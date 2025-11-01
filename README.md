@@ -48,3 +48,32 @@ Follow these steps to set up and run the Booking Detail Page locally.
 
 The key components and pages for this milestone are structured as follows:
 
+
+
+## 📝 Implementation Details
+
+The core functionality is implemented across three main components:
+
+| Component | Responsibility | Styling / Concepts |
+| :--- | :--- | :--- |
+| **`BookingForm.tsx`** | Collects user's Contact, Payment, and Billing Information. | Tailwind Grid, Input Grouping, Form Structure. |
+| **`OrderSummary.tsx`** | Displays property details, dates, and the financial breakdown. | Props Handling, Dynamic Data Rendering, Price Calculation. |
+| **`CancellationPolicy.tsx`** | Presents static policy information and ground rules. | Clear Headings, List Formatting for UX. |
+
+## 🛠️ Tools and Libraries
+
+* **Next.js:** Framework for the React application.
+* **React:** For component development.
+* **Tailwind CSS:** For all styling, layout, and responsive design utilities.
+* **TypeScript:** For enhanced type safety (as implied by the file extensions).
+
+## 👤 Author
+
+* **Musa Ogunsolu** (GitHub: [Musakalamz](https://github.com/Musakalamz))
+* **LinkedIn:** [Musa Ogunsolu](https://www.linkedin.com/in/musa-ogunsolu)
+
+---
+
+## ⚖️ License
+
+* **ALX** - This project is for educational purposes as part of the ALX curriculum.
