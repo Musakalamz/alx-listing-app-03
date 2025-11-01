@@ -1,110 +1,50 @@
-# 🏡 ALX Listing App 00
+# 🏨 Milestone 4: Booking Detail Page Implementation
 
-**Milestone 2: Responsive Property Listing Page**  
-_Project: ProDev Frontend – Week 4_
+This repository contains the solution for **Milestone 4: Booking Detail Page Implementation**, a project focused on building a fully functional and responsive booking confirmation page for a listing application using **Next.js** and **Tailwind CSS**.
 
----
+The implementation simulates a core part of major real-world travel and accommodation platforms, allowing users to review details, enter contact and payment information, and confirm their booking.
 
-## 📖 Project Overview
+## ✨ Project Highlights & Outcomes
 
-This project involves building a **responsive property listing page** using **Next.js, TypeScript, and Tailwind CSS**.  
-The application displays a collection of luxury properties with filtering capabilities, a hero section, and proper layout organization.  
-The design follows **responsive web principles** and maintains a clean, user-friendly interface across all devices.
+This milestone demonstrates proficiency in modern front-end development practices, including:
 
----
+* **Component-Based Architecture:** Structuring the page into dedicated, reusable components (`BookingForm`, `OrderSummary`, `CancellationPolicy`).
+* **Responsive UI/UX:** Utilizing **Tailwind CSS Grid** and utility classes to ensure a clear, functional layout across all device sizes.
+* **Form Layout and Grouping:** Designing a comprehensive form to collect user contact, payment, and billing details in a logically grouped and user-friendly manner.
+* **Dynamic Order Summary:** Creating a component that receives booking details as **props** to calculate and display the price breakdown (subtotal, fees, grand total).
+* **Policy Integration:** Including essential sections for **Cancellation Policy** and **Ground Rules** to enhance user trust and guidance.
 
-## 🎯 Learning Objectives
+## 🚀 Getting Started
 
-By completing this project, you will:
+Follow these steps to set up and run the Booking Detail Page locally.
 
-- Implement **responsive web design** with Tailwind CSS.
-- Build **reusable React/Next.js components** (Header, Footer, Layout).
-- Use **TypeScript interfaces** for type safety.
-- Structure a Next.js application with **logical folder hierarchy**.
-- Render **dynamic property data** from arrays.
-- Implement **filter functionality** for listings.
-- Apply **component composition best practices**.
-- Break down UI mockups into **scalable, maintainable code**.
+### Prerequisites
 
----
+* **Node.js** (LTS version recommended)
+* **npm** or **yarn**
+* **Git**
 
-## 🛠️ Tech Stack
+### Installation and Local Run
 
-- **Framework:** Next.js (React-based)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS
-- **Data Management:** Typed arrays & interfaces
-- **Version Control:** Git & GitHub
+1.  **Clone the Repository**
+    The project is a continuation of a previous repository (`alx-listing-app-00`), now renamed.
+    ```bash
+    git clone [https://github.com/Musakalamz/alx-listing-app-03.git](https://github.com/Musakalamz/alx-listing-app-03.git)
+    cd alx-listing-app-03
+    ```
 
----
+2.  **Install Dependencies**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the Application**
+    ```bash
+    npm run dev
+    ```
+    The Booking Detail Page will be accessible at `http://localhost:3000/booking` (or your application's specified URL for the booking page).
 
 ## 📂 Project Structure
 
-```bash
-alx-listing-app-00/
-├── components/
-│   └── layout/
-│       ├── Header.tsx
-│       ├── Footer.tsx
-│       └── Layout.tsx
-├── constants/
-│   └── index.ts          # Sample property listing data
-├── interfaces/
-│   └── index.ts          # PropertyProps interface
-├── pages/
-│   ├── _app.tsx          # Root wrapper with Layout
-│   └── index.tsx         # Homepage with Hero, Filters, Listings
-├── public/
-├── styles/
-│   └── globals.css
-└── README.md
+The key components and pages for this milestone are structured as follows:
 
-
-```
-
----
-
-## 🚀 Features
-
-- **Hero Section**  
-  Eye-catching banner with tagline:  
-  _“Find your favorite place here! The best prices for over 2 million properties worldwide.”_
-
-- **Filter Section**  
-  Interactive filter pills for quick property searches.
-
-- **Property Listings**  
-  Grid-based responsive cards with:
-
-  - Property name
-  - Location
-  - Rating
-  - Price
-  - Amenities/Offers
-  - Image & discount info
-
-- **Reusable Components**
-  - `Header`: Navigation, logo, search, sign-in/sign-up
-  - `Footer`: Quick links, credits
-  - `Layout`: Wrapper for consistent structure
-
----
-
-## 📌 Requirements Met
-
-- ✅ **Responsive Layouts** (mobile → tablet → desktop)
-- ✅ **Functional Filters & Listings**
-- ✅ **Typed Property Data Interface**
-- ✅ **Reusable Layout Components**
-- ✅ **Semantic HTML & Accessibility Standards**
-
----
-
-## ⚙️ Getting Started
-
-### 1. Clone Repo
-
-```bash
-git clone https://github.com/<your-username>/alx-listing-app-00.git
-cd alx-listing-app-00
-```
